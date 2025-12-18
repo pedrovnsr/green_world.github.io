@@ -1,0 +1,426 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Head Section */
+.head-section {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    background-image: url('assets/background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden; 
+}
+
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    z-index: 1; 
+}
+
+.navbar,
+.hero-text,
+.info-box {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Navbar */
+.navbar {
+    width: 80%;
+    height: 60px;
+    margin: 20px auto 0;
+    background-color: #01591e; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.logo {
+    color: white;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-btn {
+    background: none;
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    cursor: pointer;
+    position: relative;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: #c9ac0b; 
+    border-radius: 10px;
+}
+
+/* HERO */
+
+.hero-text {
+    position: absolute;
+    top: 40%;
+    left: 10%;
+    transform: translateY(-50%);
+    color: white;
+}
+
+.light-text {
+    font-weight: 300;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin: 10px 0 20px 0;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.hero-btn {
+    background: transparent;
+    border: 2px solid #c9ac0b; 
+    padding: 10px 40px;
+    color: white;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+    background-color: #c9ac0b; 
+}
+
+/* Caixa inferior direita */
+.info-box {
+    position: absolute;
+    color: white;
+    bottom: 20px;
+    right: 20px;
+    width: 500px;
+    height: 120px;
+    background-color: #01591e;
+    border-radius: 10px;
+    display: flex;
+    overflow: hidden;
+    margin-right: 100px;
+}
+
+.vertical-text {
+    color: white;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    font-weight: 400;
+    background-color: #36804e; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+}
+
+.video-box {
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.video-box video {
+    width: 100%;
+    height: auto;
+}
+
+.location-text {
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 50px;
+}
+
+
+/* SECTION SERVICES */
+.services-section {
+    width: 100%;
+    background: white;
+    padding: 80px 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+/* TOPO */
+.services-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.services-left .services-light {
+    font-weight: 300;
+    color: #013220;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.services-left .services-title {
+    font-size: 36px;
+    margin-top: 5px;
+    color: #013220;
+}
+
+.services-right {
+    width: 40%;
+    color: #333;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* CARDS */
+.services-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.service-card {
+    flex: 1;
+    border: 2px solid #013220;
+    padding: 25px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: #013220;
+}
+
+.service-icon {
+    font-size: 32px;
+}
+
+.service-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.service-card p {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.read-more {
+    background: none;
+    border: none;
+    color: #013220;
+    font-weight: 500;
+    cursor: pointer;
+    width: fit-content;
+    padding: 0;
+}
+
+/* BOTÃO INFERIOR */
+.services-bottom {
+    display: flex;
+    justify-content: center;
+}
+
+.services-btn {
+    background: none;
+    border: 2px solid #013220;
+    padding: 10px 25px;
+    color: #013220;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* ===========================
+   RESPONSIVIDADE GLOBAL
+   =========================== */
+
+/* Telas até 1100px */
+@media (max-width: 1100px) {
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .info-box {
+        width: 400px;
+        height: 110px;
+    }
+}
+
+/* Telas até 900px */
+@media (max-width: 900px) {
+
+    /* NAV */
+    .navbar {
+        width: 90%;
+        height: 55px;
+    }
+
+    .nav-btn {
+        padding: 10px 15px;
+    }
+
+    /* HERO */
+    .hero-text {
+        left: 6%;
+        top: 42%;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+        width: 80%;
+    }
+
+    /* INFO BOX */
+    .info-box {
+        width: 350px;
+        margin-right: 40px;
+    }
+}
+
+/* Telas até 768px (tablet) */
+@media (max-width: 768px) {
+
+    /* HERO */
+    .hero-text h1 {
+        font-size: 28px;
+    }
+
+    /* INFO BOX */
+    .info-box {
+        flex-direction: column;
+        height: auto;
+        width: 220px;
+    }
+
+    .vertical-text {
+        width: 100%;
+        writing-mode: horizontal-tb;
+        padding: 5px 0;
+        text-align: center;
+    }
+
+    .video-box {
+        width: 100%;
+    }
+
+    .location-text {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .services-top {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .services-right {
+        width: 100%;
+    }
+}
+
+/* Telas até 600px (celular médio) */
+@media (max-width: 600px) {
+
+    /* NAV */
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .nav-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .nav-btn {
+        padding: 10px 12px;
+    }
+
+    /* HERO */
+    .hero-text {
+        top: 45%;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 70%;
+    }
+
+    .hero-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .services-cards {
+        flex-direction: column;
+    }
+
+    .service-card {
+        width: 100%;
+    }
+}
+
+/* Telas até 450px (celular pequeno) */
+@media (max-width: 450px) {
+
+    .hero-text {
+        left: 5%;
+    }
+
+    .hero-text h1 {
+        font-size: 24px;
+        width: 90%;
+    }
+
+    .services-title {
+        font-size: 28px;
+    }
+
+    .service-card h3 {
+        font-size: 18px;
+    }
+}
+
+
